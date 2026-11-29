@@ -1,0 +1,19 @@
+# 環境変数・認証情報
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc
+.netrc
+*.pem
+*.key
+
+# 依存関係・生成物・端末固有情報
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
